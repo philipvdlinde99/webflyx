@@ -1,0 +1,42 @@
+[33mcommit b956005760a30771b317d0d48f94b51e6887f3da[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 25 16:05:27 2026 +0100
+
+    G: update titles.md
+
+[33mcommit 190295fdf54921114f5c6210b14a5e9fbf7d9c49[m
+Merge: 5d2279b 671a1bd
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 25 15:05:05 2026 +0100
+
+    F: Merge branch 'add_classics'
+
+[33mcommit 5d2279beeda8f3a5c3dcba013fc71dd2ddc27e07[m
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 25 15:02:57 2026 +0100
+
+    E: update contents.md
+
+[33mcommit 671a1bd8b11e0aa7c13ed5bc480813655a42bc19[m
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 25 14:51:17 2026 +0100
+
+    D: Add classics.csv
+
+[33mcommit a4407f206fd779dc16933faae468a492407b121d[m
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 18 11:41:48 2026 +0100
+
+    C: add quotes
+
+[33mcommit 6b9f150f78ed943e419ed719fd1906c5a87520d4[m
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 18 11:35:51 2026 +0100
+
+    B:add titles
+
+[33mcommit d6afcdfc88ae6a759d4dc64b9200f1db3471e93c[m
+Author: Philip van der Linde <s1148407@student.windesheim.nl>
+Date:   Wed Mar 18 11:11:29 2026 +0100
+
+    A: add contents.md
